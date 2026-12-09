@@ -40,9 +40,69 @@ dns:
 proxies:
   - type: vmess
     name: 🇺🇸 美国 | USA
-    server: fctwi.xiaoyan.io
-    port: 16648
-    uuid: 967fbc94-fccd-46c2-9241-be92d4906186
+    server: 107.175.76.215
+    port: 1288
+    uuid: 29a72eac-a4d1-4526-8fa0-d3ecc4e38b44
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: 🇺🇸 美国 | USA (2)
+    server: 172.245.106.236
+    port: 23567
+    uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: 🇺🇸 美国 | USA (3)
+    server: 172.245.106.236
+    port: 52080
+    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: 🇺🇸 美国 | USA (4)
+    server: 107.172.18.132
+    port: 52080
+    uuid: 2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: 西班牙(TG:@tccjd)
+    server: 85.137.247.54
+    port: 18565
+    uuid: 853a251f-de85-40cc-84a6-ab8748c7258c
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: 西班牙(TG:@tccjd) (2)
+    server: 85.137.247.54
+    port: 18565
+    uuid: 853a251f-de85-40cc-84a6-ab8748c7258c
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vmess
+    name: (TG:@tccjd)中国香港
+    server: m.cnmjin.net
+    port: 16622
+    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
     cipher: auto
     alterId: 0
     udp: true
@@ -52,12 +112,29 @@ proxies:
     ws-opts:
       path: /
       headers:
-        Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
+        Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
   - type: vmess
-    name: (TG:@tccjd) 伊朗
-    server: Ir.wbzo.ir
-    port: 2070
-    uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+    name: (TG:@tccjd)中国香港 (2)
+    server: m.cnmjin.net
+    port: 16622
+    uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+    cipher: auto
+    alterId: 0
+    udp: true
+    tls: false
+    servername: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    sni: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+  - type: vmess
+    name: (TG:@tccjd)西班牙
+    server: 85.137.247.54
+    port: 18565
+    uuid: 853a251f-de85-40cc-84a6-ab8748c7258c
     cipher: auto
     alterId: 0
     udp: true
@@ -65,7 +142,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹 意大利 | ITA
-    server: 202.50.253.72
+    server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -74,7 +151,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹 意大利 | ITA (2)
-    server: 202.50.253.18
+    server: 202.50.253.90
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -83,25 +160,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 🇮🇹 意大利 | ITA (3)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 🇮🇹 意大利 | ITA (4)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 🇮🇹 意大利 | ITA (5)
-    server: 202.50.253.54
+    server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -110,7 +169,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 01(TG:@tccjd)
-    server: 47.254.128.109
+    server: 47.254.143.169
     port: 443
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     cipher: 2022-blake3-chacha20-poly1305
@@ -119,7 +178,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 02(TG:@tccjd)
-    server: 47.254.167.157
+    server: 47.254.143.169
     port: 443
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     cipher: 2022-blake3-chacha20-poly1305
@@ -128,16 +187,7 @@ proxies:
     skip-cert-verify: false
   - type: ss
     name: 03(TG:@tccjd)
-    server: 47.254.167.157
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 04(TG:@tccjd)
-    server: 47.254.167.157
+    server: 47.254.143.169
     port: 443
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     cipher: 2022-blake3-chacha20-poly1305
@@ -154,6 +204,195 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
+    name: 02(TG:@tccjd) (2)
+    server: waic.pro.main.sys-metric-report.com
+    port: 28014
+    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 03(TG:@tccjd) (2)
+    server: 88.216.254.18
+    port: 1080
+    password: V7WLaYdujkwnj6xxXq-2BSxGWEcSJtTA
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 04(TG:@tccjd)
+    server: 13.140.89.205
+    port: 1080
+    password: MYOZE7eRJPhzd1vg-FfLjxLs3-XuQhzW
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 05(TG:@tccjd)
+    server: vpnstan.ahbpanel.ir
+    port: 57078
+    password: MYOZE7eRJPhzd1vg-FfLjxLs3-XuQhzW
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 06(TG:@tccjd)
+    server: 51.195.248.87
+    port: 14116
+    password: 8bc8CZHJUuNcD6pI66wcSxXhYWB4iORQ
+    cipher: aes-128-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 07(TG:@tccjd)
+    server: 15.235.57.6
+    port: 8080
+    password: kxhnt5jtykd328cg
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 08(TG:@tccjd)
+    server: e1.cover20.ir
+    port: 51570
+    password: Yi5k1J5KVbfTuP5vHzeLO8+UDPyAC0rSIcZUBhnd+ig=
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 09(TG:@tccjd)
+    server: e3.cover20.ir
+    port: 56985
+    password: IlSY+D+ttxp8OM8tXCCsWnKh3Eh6Kl4rAAv3nE0X08Q=
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 10(TG:@tccjd)
+    server: 15.235.57.6
+    port: 8080
+    password: kxhnt5jtykd328cg
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 11(TG:@tccjd)
+    server: tu1.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 12(TG:@tccjd)
+    server: ger2.soft98ver2.com
+    port: 305
+    password: W4W6T7Th-x0ivl06YkxYVBr6bTLsItVC
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 13(TG:@tccjd)
+    server: tu3.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 14(TG:@tccjd)
+    server: tu3.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 15(TG:@tccjd)
+    server: tu3.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 16(TG:@tccjd)
+    server: tu1.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 17(TG:@tccjd)
+    server: net.soft98ver2.com
+    port: 301
+    password: W4W6T7Th-x0ivl06YkxYVBr6bTLsItVC
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 18(TG:@tccjd)
+    server: tu1.fluxzone.ir
+    port: 3030
+    password: n7BwWP3fMTMkaJK6Z5vqQhHG3ZIBC-lU
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 19(TG:@tccjd)
+    server: ger2.soft98ver2.com
+    port: 305
+    password: W4W6T7Th-x0ivl06YkxYVBr6bTLsItVC
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 20(TG:@tccjd)
+    server: net.soft98ver2.com
+    port: 301
+    password: W4W6T7Th-x0ivl06YkxYVBr6bTLsItVC
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 21(TG:@tccjd)
+    server: 62.220.121.254
+    port: 800
+    password: c57d67f0884d4b76a61f7b697e883de2
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 22(TG:@tccjd)
+    server: 62.220.121.254
+    port: 800
+    password: c57d67f0884d4b76a61f7b697e883de2
+    cipher: chacha20-ietf-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
     name: 01(TG:@tccjd) (3)
     server: 202.50.253.36
     port: 19999
@@ -163,106 +402,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 02(TG:@tccjd) (2)
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 03(TG:@tccjd) (2)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 04(TG:@tccjd) (2)
-    server: 202.50.253.90
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 05(TG:@tccjd)
-    server: 202.50.253.81
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 06(TG:@tccjd)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 07(TG:@tccjd)
-    server: 202.50.253.54
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 08(TG:@tccjd)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 09(TG:@tccjd)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 美国(TG:@tccjd)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 意大利(TG:@tccjd)
-    server: 202.50.253.45
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 美国(TG:@tccjd) (2)
-    server: 202.50.253.36
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 意大利(TG:@tccjd) (2)
+    name: 02(TG:@tccjd) (3)
     server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -271,25 +411,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 意大利(TG:@tccjd) (3)
-    server: 202.50.253.54
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 意大利(TG:@tccjd) (4)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: 意大利(TG:@tccjd) (5)
+    name: 03(TG:@tccjd) (3)
     server: 202.50.253.81
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -298,29 +420,155 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 德国(TG:@tccjd)
-    server: 47.254.167.157
-    port: 443
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    cipher: 2022-blake3-chacha20-poly1305
+    name: 04(TG:@tccjd) (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 美国(TG:@tccjd) (3)
-    server: waic.pro.main.sys-metric-report.com
-    port: 28014
-    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-    cipher: chacha20-ietf-poly1305
+    name: 05(TG:@tccjd) (2)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: 美国(TG:@tccjd) (4)
-    server: waic.pro.main.sys-metric-report.com
-    port: 28014
-    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-    cipher: chacha20-ietf-poly1305
+    name: 06(TG:@tccjd) (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 07(TG:@tccjd) (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 01(TG:@tccjd) (4)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 02(TG:@tccjd) (4)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 03(TG:@tccjd) (4)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 04(TG:@tccjd) (3)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 05(TG:@tccjd) (3)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 06(TG:@tccjd) (3)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 07(TG:@tccjd) (3)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 08(TG:@tccjd) (2)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 09(TG:@tccjd) (2)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 10(TG:@tccjd) (2)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 11(TG:@tccjd) (2)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 12(TG:@tccjd) (2)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 13(TG:@tccjd) (2)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
     tls: false
     skip-cert-verify: false
@@ -334,25 +582,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: (TG:@tccjd) 美国
-    server: waic.pro.main.sys-metric-report.com
-    port: 28014
-    password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-    cipher: chacha20-ietf-poly1305
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd) 新西兰
-    server: 202.50.253.72
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd) 新西兰 (2)
+    name: 美国(TG:@tccjd)
     server: 202.50.253.36
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -361,8 +591,8 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: (TG:@tccjd) 新西兰 (3)
-    server: 202.50.253.81
+    name: 美国(TG:@tccjd) (2)
+    server: 202.50.253.72
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     cipher: aes-256-gcm
@@ -370,43 +600,7 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: (TG:@tccjd) 新西兰 (4)
-    server: 202.50.253.18
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd)新西兰
-    server: 202.50.253.54
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd) 新西兰 (5)
-    server: 202.50.253.63
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd) 新西兰 (6)
-    server: 202.50.253.27
-    port: 19999
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    cipher: aes-256-gcm
-    udp: true
-    tls: false
-    skip-cert-verify: false
-  - type: ss
-    name: (TG:@tccjd) 新西兰 (7)
+    name: 意大利(TG:@tccjd)
     server: 202.50.253.99
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -415,7 +609,97 @@ proxies:
     tls: false
     skip-cert-verify: false
   - type: ss
-    name: (TG:@tccjd) 新西兰 (8)
+    name: 新西兰(TG:@tccjd) (2)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (2)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (3)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (4)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (5)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (6)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (7)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国(TG:@tccjd) (3)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (8)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (9)
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (10)
     server: 202.50.253.90
     port: 19999
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -423,54 +707,507 @@ proxies:
     udp: true
     tls: false
     skip-cert-verify: false
-  - type: vless
-    name: 🇺🇸 美国 | USA (2)
-    server: 34y35554.cloudflare.182682.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  - type: ss
+    name: 意大利(TG:@tccjd) (11)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
-    servername: tw1.bbusxxxh.top
-    sni: tw1.bbusxxxh.top
+    tls: false
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: tw1.bbusxxxh.top
-  - type: vless
-    name: 🇺🇸 美国 | USA (3)
-    server: er5we.cf.877774.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  - type: ss
+    name: 意大利(TG:@tccjd) (12)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
-    servername: era01.gg9901.uk
-    sni: era01.gg9901.uk
+    tls: false
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: era01.gg9901.uk
-  - type: vless
-    name: 🇭🇰 香港 | HKG
-    server: hk.cf.877774.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+  - type: ss
+    name: 美国(TG:@tccjd) (4)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
     udp: true
-    tls: true
-    servername: eeeccc.tkgogocsgo.top
-    sni: eeeccc.tkgogocsgo.top
+    tls: false
     skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: eeeccc.tkgogocsgo.top
+  - type: ss
+    name: 美国(TG:@tccjd) (5)
+    server: 47.254.143.169
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (13)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (14)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (15)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 新西兰(TG:@tccjd) (3)
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (16)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (17)
+    server: 202.50.253.27
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (18)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (19)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国(TG:@tccjd) (6)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 意大利(TG:@tccjd) (20)
+    server: 202.50.253.90
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: 美国(TG:@tccjd) (7)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd)新西兰
+    server: 202.50.253.36
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 美国
+    server: 47.254.149.88
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 新西兰
+    server: 202.50.253.81
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd)新西兰 (2)
+    server: 202.50.253.99
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 新西兰 (2)
+    server: 202.50.253.63
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd)新西兰 (3)
+    server: 202.50.253.54
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 新西兰 (3)
+    server: 202.50.253.18
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 新西兰 (4)
+    server: 202.50.253.72
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: ss
+    name: (TG:@tccjd) 新西兰 (5)
+    server: 202.50.253.45
+    port: 19999
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    cipher: aes-256-gcm
+    udp: true
+    tls: false
+    skip-cert-verify: false
   - type: vless
     name: 🇸🇬 新加坡 | SGP
-    server: www.buydomains.com
+    server: 104.18.38.186
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇸🇬 新加坡 | SGP (2)
+    server: 172.64.148.99
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇸🇬 新加坡 | SGP (3)
+    server: 172.64.148.161
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇸🇬 新加坡 | SGP (4)
+    server: 104.18.42.163
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇯🇵 日本 | JPN
+    server: 167.148.6.161
+    port: 2083
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇯🇵 日本 | JPN (2)
+    server: 154.83.93.197
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇺🇸 美国 | USA (5)
+    server: 172.64.229.21
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇺🇸 美国 | USA (6)
+    server: www.visa.com
+    port: 2083
+    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+    udp: true
+    tls: true
+    servername: v4-77j.pages.dev
+    sni: v4-77j.pages.dev
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: v4-77j.pages.dev
+  - type: vless
+    name: 🇺🇸 美国 | USA (7)
+    server: 104.17.158.241
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇩🇪 德国 | DEU
+    server: 172.66.136.107
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇳🇱 荷兰 | NLD
+    server: 31.58.234.250
+    port: 443
+    uuid: edb14f58-3850-4783-b4e9-eb612667fe24
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl1.starisix2026.top
+    sni: nl1.starisix2026.top
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
+      short-id: f1a5e1d9
+  - type: vless
+    name: 🇩🇪 德国 | DEU (2)
+    server: 172.66.207.81
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇫🇷 法国 | FRA
+    server: 153.56.231.163
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    udp: true
+    tls: true
+    servername: 3501c7g.nl22.h1clayd.shop
+    sni: 3501c7g.nl22.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: TwDpt_IUMa1QNFR89rBJq9Ky90fY856EH5pjVVpAgCk
+      short-id: ba21e90c0b8bd155
+    network: grpc
+    grpc-opts: {}
+  - type: vless
+    name: 🇬🇧 英国 | GBR
+    server: eu121.cdn77.icu
+    port: 443
+    uuid: 327487f5-8665-48df-9e76-f1bee6d16557
+    udp: true
+    tls: true
+    servername: 127.0.0.1
+    sni: 127.0.0.1
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M
+      short-id: 1ed136481e0ede74
+  - type: vless
+    name: 🇳🇱 荷兰 | NLD (2)
+    server: 104.21.82.22
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇩🇪 德国 | DEU (3)
+    server: 172.66.210.87
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 🇺🇸 美国 | USA (8)
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: 6247b9f1-ca26-45fa-bdf4-00533e5c2632
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: eslfast.com
+    sni: eslfast.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: 🇳🇱 荷兰 | NLD (3)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: 🇨🇿 捷克 | CZE
+    server: 91.199.147.41
     port: 443
     uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
     udp: true
@@ -485,452 +1222,200 @@ proxies:
       headers:
         Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
   - type: vless
-    name: 🇸🇬 新加坡 | SGP (2)
-    server: 104.18.41.145
+    name: 🇺🇸 美国 | USA (9)
+    server: 104.16.149.10
     port: 443
-    uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
     udp: true
     tls: true
-    servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    sni: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
     skip-cert-verify: false
     client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
       headers:
-        Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+        Host: aaangw.ccwu.cc
   - type: vless
-    name: 🇯🇵 日本 | JPN
-    server: 651feae6.cloudflare.182682.xyz
+    name: 🇺🇸 美国 | USA (10)
+    server: 104.17.129.240
     port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
     udp: true
     tls: true
-    servername: 33333.bpjp2027.top
-    sni: 33333.bpjp2027.top
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
     skip-cert-verify: false
+    client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /images
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
       headers:
-        Host: 33333.bpjp2027.top
-  - type: vless
-    name: 🇯🇵 日本 | JPN (2)
-    server: jllp.cf.877774.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: jp.bbusxxxh.top
-    sni: jp.bbusxxxh.top
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: jp.bbusxxxh.top
-  - type: vless
-    name: 🇺🇸 美国 | USA (4)
-    server: uuafe56.cf.877774.xyz
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: uua01.gg9901.uk
-    sni: uua01.gg9901.uk
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: uua01.gg9901.uk
-  - type: vless
-    name: 🇺🇸 美国 | USA (5)
-    server: 23.227.38.171
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: eeeccc.ttttlefjljl.xyz
-    sni: eeeccc.ttttlefjljl.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: eeeccc.ttttlefjljl.xyz
-  - type: vless
-    name: 🇺🇸 美国 | USA (6)
-    server: 23.227.38.221
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: eeeccc.ttttlefjljl.xyz
-    sni: eeeccc.ttttlefjljl.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: eeeccc.ttttlefjljl.xyz
-  - type: vless
-    name: 🇺🇸 美国 | USA (7)
-    server: 23.227.38.48
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: uub01.gg9901.uk
-    sni: uub01.gg9901.uk
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: uub01.gg9901.uk
-  - type: vless
-    name: 🇳🇱 荷兰 | NLD
-    server: 185.16.110.62
-    port: 2052
-    uuid: 85432578-96fd-4613-a255-e235a81cc94b
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /?ed=2052
-      headers:
-        Host: cd90.u8o.lol
-  - type: vless
-    name: 🇫🇷 法国 | FRA
-    server: 6bf329t.nl22.h1clayd.shop
-    port: 443
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 6bf329t.nl22.h1clayd.shop
-    sni: 6bf329t.nl22.h1clayd.shop
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-      short-id: 92aee92130b46fe2
-  - type: vless
-    name: 🇺🇸 美国 | USA (8)
-    server: 23.227.38.76
-    port: 443
-    uuid: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: eeeccc.ttttlefjljl.xyz
-    sni: eeeccc.ttttlefjljl.xyz
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /images
-      headers:
-        Host: eeeccc.ttttlefjljl.xyz
+        Host: aaangw.ccwu.cc
   - type: vless
     name: 🇸🇪 瑞典 | SWE
-    server: 79.141.174.144
+    server: 2.26.124.209
     port: 443
-    uuid: ba373a70-295f-482d-a471-8bc17b54e23b
-    udp: true
-    tls: true
-    servername: seb.899themes.pro
-    sni: seb.899themes.pro
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-      short-id: 27350908de933e09
-    network: grpc
-    grpc-opts: {}
-  - type: vless
-    name: 🇨🇦 加拿大 | CAN
-    server: 79.141.166.81
-    port: 443
-    uuid: ba373a70-295f-482d-a471-8bc17b54e23b
-    udp: true
-    tls: true
-    servername: hazelforge.xyz
-    sni: hazelforge.xyz
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-      short-id: 27350908de933e09
-    network: grpc
-    grpc-opts: {}
-  - type: vless
-    name: 🇩🇪 德国 | DEU
-    server: 172.67.67.89
-    port: 443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /pdf/out.html
-      headers:
-        Host: v1n4.11676767.xyz
-  - type: vless
-    name: 🇩🇪 德国 | DEU (2)
-    server: bookend.filnex.baby
-    port: 443
-    uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-    udp: true
-    tls: true
-    servername: ferncrest.gerqix.online
-    sni: ferncrest.gerqix.online
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: firefox
-    network: ws
-    ws-opts:
-      path: /api/de1/stream
-      headers:
-        Host: bookend.filnex.baby
-  - type: vless
-    name: 🇩🇪 德国 | DEU (3)
-    server: quirivoo.ir
-    port: 2052
-    uuid: dc780059-8b89-42d1-94eb-1c1d1bbbdd2f
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: quirivoo.ir
-  - type: vless
-    name: 🇺🇸 美国 | USA (9)
-    server: 134.122.0.192
-    port: 443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /pdf/out.html
-      headers:
-        Host: v1n4.11676767.xyz
-  - type: vless
-    name: 🇩🇪 德国 | DEU (4)
-    server: 77.91.86.194
-    port: 8443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /pdf/out.html
-      headers:
-        Host: v1n4.11676767.xyz
-  - type: vless
-    name: 🇦🇲 AM_20
-    server: 2.56.207.123
-    port: 443
-    uuid: ba373a70-295f-482d-a471-8bc17b54e23b
+    uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: ironlark.xyz
-    sni: ironlark.xyz
+    servername: gateway.icloud.com
+    sni: gateway.icloud.com
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-      short-id: 27350908de933e09
+      public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
+      short-id: "54325343"
   - type: vless
-    name: 🇷🇺 俄罗斯 | RUS
-    server: leviko-ru0640.shopingggg.ir
+    name: 🇺🇸 美国 | USA (11)
+    server: 104.17.151.187
     port: 443
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
     udp: true
     tls: true
-    servername: vps3.nemnogogo.com
-    sni: vps3.nemnogogo.com
-    skip-cert-verify: false
-    alpn:
-      - h2
-    client-fingerprint: firefox
-    network: grpc
-    grpc-opts: {}
-  - type: vless
-    name: 🇪🇪 爱沙尼亚 | EST
-    server: 185.174.135.219
-    port: 443
-    uuid: ba373a70-295f-482d-a471-8bc17b54e23b
-    udp: true
-    tls: true
-    servername: eeb.899themes.pro
-    sni: eeb.899themes.pro
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-      short-id: 27350908de933e09
-    network: grpc
-    grpc-opts: {}
-  - type: vless
-    name: 🇷🇺 俄罗斯 | RUS (2)
-    server: vps3.nemnogogo.com
-    port: 443
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-    udp: true
-    tls: true
-    servername: vps3.nemnogogo.com
-    sni: vps3.nemnogogo.com
-    skip-cert-verify: false
-    alpn:
-      - h2
-    client-fingerprint: firefox
-    network: grpc
-    grpc-opts: {}
-  - type: vless
-    name: 🇩🇪 德国 | DEU (5)
-    server: 178.17.48.50
-    port: 8443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
     skip-cert-verify: false
     client-fingerprint: chrome
     network: ws
     ws-opts:
-      path: /pdf/out.html
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
       headers:
-        Host: v1n4.11676767.xyz
+        Host: aaangw.ccwu.cc
   - type: vless
-    name: 🇷🇴 罗马尼亚 | ROU
-    server: 46.28.67.210
+    name: 🇱🇹 立陶宛 | LTU
+    server: 8e6bb6t.lt4.h1clayd.click
     port: 443
-    uuid: ba373a70-295f-482d-a471-8bc17b54e23b
+    uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+    flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: foxbramble.xyz
-    sni: foxbramble.xyz
+    servername: 8e6bb6t.lt4.h1clayd.click
+    sni: 8e6bb6t.lt4.h1clayd.click
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: pR39Vv5qhk8r6akOicoy6mMs4-ppSWUez8MyAXG7wwQ
-      short-id: 27350908de933e09
+      public-key: fHff09fvQeBpw3zczO4b0vWU2MH26Da9LUb4qhVEPho
+      short-id: 9c145a27121cb35b
+  - type: vless
+    name: 🇳🇱 荷兰 | NLD (4)
+    server: 167.172.35.223
+    port: 443
+    uuid: 40992c2a-513e-4837-9594-23411fd42afd
+    udp: true
+    tls: false
+    skip-cert-verify: false
+  - type: vless
+    name: 🇵🇱 波兰 | POL
+    server: 189.74.116.12
+    port: 443
+    uuid: 56722b23-ac9f-4fa9-aed1-5893e435aa8f
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: api.mediatropa.cc
+    sni: api.mediatropa.cc
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+      short-id: a8
+  - type: vless
+    name: 🇬🇪 GE_78
+    server: 196.196.148.211
+    port: 443
+    uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6583f4t.ge2.h1clayd.shop
+    sni: 6583f4t.ge2.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM
+      short-id: 83c407fc48bbc706
+  - type: vless
+    name: 🇮🇳 印度 | IND
+    server: india.fastdbn.com
+    port: 8443
+    uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
+    udp: true
+    tls: true
+    servername: ftp.debian.org
+    sni: ftp.debian.org
+    skip-cert-verify: false
+    client-fingerprint: qq
+    reality-opts:
+      public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
     network: grpc
     grpc-opts: {}
   - type: vless
-    name: 🇪🇸 西班牙 | ESP
-    server: 194.58.60.228
+    name: 🇳🇱 荷兰 | NLD (5)
+    server: ac08d6g.nl9.h1clayd.click
     port: 443
-    uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
     udp: true
     tls: true
-    servername: node43.lmdscdn.ru
-    sni: node43.lmdscdn.ru
+    servername: ac08d6g.nl9.h1clayd.click
+    sni: ac08d6g.nl9.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: kGlpQIMjtHkUMv1D1uTNrupwZaPphFWMthH_jdlR3SQ
+      short-id: 203d76e52ac3e4d8
+    network: grpc
+    grpc-opts: {}
+  - type: vless
+    name: 🇫🇷 法国 | FRA (2)
+    server: 156.154.245.83
+    port: 443
+    uuid: 73bcd72f-9545-4cb8-8daf-7d004501880d
+    udp: true
+    tls: true
+    servername: aaangw.ccwu.cc
+    sni: aaangw.ccwu.cc
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /proxyip=proxy.mia.xx.kg?ed=2560
+      headers:
+        Host: aaangw.ccwu.cc
+  - type: vless
+    name: 俄罗斯(TG:@tccjd)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
     skip-cert-verify: false
     client-fingerprint: edge
     reality-opts:
-      public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-      short-id: c5548af15927b698
-    network: grpc
-    grpc-opts: {}
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
   - type: vless
-    name: 🇸🇬 新加坡 | SGP (3)
-    server: 168.144.132.93
-    port: 443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /pdf/out.html
-      headers:
-        Host: v1n4.11676767.xyz
-  - type: vless
-    name: 🇸🇬 新加坡 | SGP (4)
-    server: 188.166.231.184
-    port: 443
-    uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-    udp: true
-    tls: true
-    servername: v1n4.11676767.xyz
-    sni: v1n4.11676767.xyz
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /pdf/out.html
-      headers:
-        Host: v1n4.11676767.xyz
-  - type: vless
-    name: 美国(TG:@tccjd) (5)
-    server: hw8.iranichergh.com
-    port: 993
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    udp: true
-    tls: true
-    servername: hw8.iranichergh.com.
-    sni: hw8.iranichergh.com.
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-  - type: vless
-    name: 美国(TG:@tccjd) (6)
-    server: hw8.iranichergh.com
-    port: 993
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    udp: true
-    tls: true
-    servername: hw8.iranichergh.com.
-    sni: hw8.iranichergh.com.
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-  - type: vless
-    name: 英国(TG:@tccjd)
-    server: 2.26.251.236
-    port: 443
-    uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
+    name: 美国(TG:@tccjd) (8)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: mental-deprivation.ru
-    sni: mental-deprivation.ru
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
     skip-cert-verify: false
-    client-fingerprint: firefox
+    client-fingerprint: chrome
     reality-opts:
-      public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-      short-id: 4ff31b18d1bd8227
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
   - type: vless
-    name: 俄罗斯(TG:@tccjd)
+    name: 俄罗斯(TG:@tccjd) (2)
     server: 178.248.236.229
     port: 443
     uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
@@ -945,54 +1430,844 @@ proxies:
       public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
       short-id: d05a120d3506d2cc
   - type: vless
-    name: 日本(TG:@tccjd)
-    server: jp2music.xyy123.win
+    name: 俄罗斯(TG:@tccjd) (3)
+    server: 178.248.236.229
     port: 443
-    uuid: 8816de02-ceeb-4155-a539-074e8de44ee6
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: us.amazon.com
-    sni: us.amazon.com
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
     skip-cert-verify: false
     client-fingerprint: chrome
     reality-opts:
-      public-key: GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc
-      short-id: 253e450553a2
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
   - type: vless
-    name: 美国(TG:@tccjd) (7)
-    server: 83.141.92.168
-    port: 443
-    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    name: 印度(TG:@tccjd)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: sladovna.russianpiwo.fun
-    sni: sladovna.russianpiwo.fun
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
     skip-cert-verify: false
-    client-fingerprint: chrome
+    client-fingerprint: firefox
     reality-opts:
-      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
-      short-id: 7a7d19880a9ee786
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
   - type: vless
-    name: 美国(TG:@tccjd) (8)
-    server: 83.141.92.168
+    name: 俄罗斯(TG:@tccjd) (4)
+    server: 178.248.236.229
     port: 443
-    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
     flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: sladovna.russianpiwo.fun
-    sni: sladovna.russianpiwo.fun
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
     skip-cert-verify: false
     client-fingerprint: chrome
     reality-opts:
-      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
-      short-id: 7a7d19880a9ee786
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (5)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 美国(TG:@tccjd) (9)
+    server: free.fugui.lol
+    port: 54075
+    uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: 美国(TG:@tccjd) (10)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 美国(TG:@tccjd) (11)
+    server: 31.59.116.161
+    port: 443
+    uuid: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+    udp: true
+    tls: true
+    servername: www.samsung.com
+    sni: www.samsung.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: dVUZKjDwnF7ubnhOxbEVcKxwczLZt7dl_TH-_RGKpiI
+      short-id: 0c7d54bc
+    network: xhttp
+    xhttp-opts:
+      path: /
+      host: www.samsung.com
+      mode: auto
+  - type: vless
+    name: 美国(TG:@tccjd) (12)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 美国(TG:@tccjd) (13)
+    server: 196.196.148.90
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 7aa271t.es9.h1clayd.click
+    sni: 7aa271t.es9.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+      short-id: 42426c882c5fcd41
+  - type: vless
+    name: 西班牙(TG:@tccjd) (3)
+    server: 196.245.52.183
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 15b171g.nl7.h1clayd.click
+    sni: 15b171g.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
+      short-id: 50a749f0eccb628c
+    network: grpc
+    grpc-opts:
+      grpc-service-name: 5b79e8a94241
+  - type: vless
+    name: 西班牙(TG:@tccjd) (4)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 美国(TG:@tccjd) (14)
+    server: 196.196.148.85
+    port: 443
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    udp: true
+    tls: true
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
+  - type: vless
+    name: 美国(TG:@tccjd) (15)
+    server: 104.26.14.111
+    port: 443
+    uuid: 30610baf-4645-4c7b-9a22-0d0a0a79eab5
+    udp: true
+    tls: true
+    servername: mao.kipfelmao.de5.net
+    sni: mao.kipfelmao.de5.net
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /api/v1/guests/profiles/5de14443985f/
+      headers:
+        Host: mao.kipfelmao.de5.net
+  - type: vless
+    name: 香港(TG:@tccjd)
+    server: 0e05f970-tki800-traezq-1t5n1.hk2.hyhuawei.com
+    port: 443
+    uuid: ea800f9e-ca6c-11ef-8e74-f23c913c8d2b
+    udp: true
+    tls: true
+    servername: download.windowsupdate.com
+    sni: download.windowsupdate.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: c9DdggKaJGSH7FN3JgGbi9ZvsUqOGGpIr7BhzTWeTCo
+  - type: vless
+    name: 美国(TG:@tccjd) (16)
+    server: 47.251.163.147
+    port: 443
+    uuid: 0aa4c943-cb18-4c8c-80be-34424b93ee29
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA
+      short-id: d981ca1f40d41290
+  - type: vless
+    name: 美国(TG:@tccjd) (17)
+    server: 137.175.6.15
+    port: 443
+    uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.apple.com
+    sni: www.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+      short-id: 757dc37bbfc27a79
+  - type: vless
+    name: 美国(TG:@tccjd) (18)
+    server: 186.241.113.196
+    port: 24605
+    uuid: 38a3c008-b730-4b5c-b654-1a5453d24e8e
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gateway.icloud.com
+    sni: gateway.icloud.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: OMw1bo_JwLG61eycCxczLlK4BUViVp4SHcD8eh2Aol4
+      short-id: 4ef4b7e137b38248
+  - type: vless
+    name: 美国(TG:@tccjd) (19)
+    server: free.fugui.lol
+    port: 54075
+    uuid: 1a5f9e1c-8dd1-48e1-8df0-a652d4b590c9
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (6)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (7)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 美国(TG:@tccjd) (20)
+    server: piracy-android.video-streams.org
+    port: 443
+    uuid: 909259b0-0a30-4ef5-bfd8-5ffe5d99cb56
+    udp: true
+    tls: true
+    servername: piracy-android.video-streams.org
+    sni: piracy-android.video-streams.org
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: piracy-android.video-streams.org
+  - type: vless
+    name: 荷兰(TG:@tccjd)
+    server: 171.22.183.156
+    port: 443
+    uuid: 09cf3270-bf1a-42fd-b70b-4b41a6ca25a3
+    udp: true
+    tls: true
+    servername: nl1.jetservaki.fit
+    sni: nl1.jetservaki.fit
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg
+      short-id: 884b938083b628d2
+    network: grpc
+    grpc-opts:
+      grpc-service-name: grpc
+  - type: vless
+    name: 英国(TG:@tccjd)
+    server: 140.225.209.131
+    port: 11443
+    uuid: 2462c208-e2e8-4071-95a7-afaae3ab9f0d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 140.225.209.130
+    sni: 140.225.209.130
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: aRrXkr-ISYHOylnMElRKZ4BoHBdgXLBDgBmCC899j1w
+      short-id: 1b10fef2d97c68a3
+  - type: vless
+    name: 加拿大(TG:@tccjd)
+    server: vless2.gem-audio2.us.ci
+    port: 443
+    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    udp: true
+    tls: true
+    servername: vless2.gem-audio2.us.ci
+    sni: vless2.gem-audio2.us.ci
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /fp=chrome
+  - type: vless
+    name: 加拿大(TG:@tccjd) (2)
+    server: vless2.gem-audio2.us.ci
+    port: 443
+    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    udp: true
+    tls: true
+    servername: vless2.gem-audio2.us.ci
+    sni: vless2.gem-audio2.us.ci
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: "%2F"
+  - type: vless
+    name: 印尼(TG:@tccjd)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (8)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 印尼(TG:@tccjd) (2)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 阿尔巴尼亚(TG:@tccjd)
+    server: 151.123.187.198
+    port: 443
+    uuid: b24ad12f-f6ce-4f0b-a264-d58a76104026
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: al2.magazinnarubeva.ru
+    sni: al2.magazinnarubeva.ru
+    skip-cert-verify: false
+    reality-opts:
+      public-key: trN5x0amt2YuVzF2vZnK294YBAuh_zl5QkZjPyWz-TI
+      short-id: 8718c58d3d51db59
+  - type: vless
+    name: 印尼(TG:@tccjd) (3)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 荷兰(TG:@tccjd) (2)
+    server: 31.58.234.250
+    port: 443
+    uuid: 51e02821-cf0f-48d2-800f-0b6fb0bca99b
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl1.starisix2026.top
+    sni: nl1.starisix2026.top
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
+      short-id: f1a5e1d9
+  - type: vless
+    name: 德国(TG:@tccjd)
+    server: 153.56.231.182
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 21fe89t.de35.h1clayd.shop
+    sni: 21fe89t.de35.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+      short-id: e8ad90b7cad2ed75
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (9)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 美国(TG:@tccjd) (21)
+    server: 209.50.50.174
+    port: 443
+    uuid: 41b8b7e5-17bc-496e-a725-125545bb2c57
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18
+      short-id: "12"
+  - type: vless
+    name: 荷兰(TG:@tccjd) (3)
+    server: 87.58.203.4
+    port: 8443
+    uuid: 91c1a221-05b2-4dd5-b5ab-d9793f8a7a6b
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl8.zelviroi.org
+    sni: nl8.zelviroi.org
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+      short-id: 7da3ba09a037e956
+  - type: vless
+    name: 荷兰(TG:@tccjd) (4)
+    server: nl1.starisix2026.top
+    port: 443
+    uuid: 51e02821-cf0f-48d2-800f-0b6fb0bca99b
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl1.starisix2026.top
+    sni: nl1.starisix2026.top
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
+      short-id: f1a5e1d9
+  - type: vless
+    name: 美国(TG:@tccjd) (22)
+    server: 209.50.50.174
+    port: 443
+    uuid: 41b8b7e5-17bc-496e-a725-125545bb2c57
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18
+      short-id: "12"
+  - type: vless
+    name: 美国(TG:@tccjd) (23)
+    server: 193.202.113.122
+    port: 443
+    uuid: 6e7074b7-1af9-441d-9e01-2364e3eb8460
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 170.0.0.192.in-addr.arpa
+    sni: 170.0.0.192.in-addr.arpa
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI
+      short-id: ee169e93d3c277a1
+  - type: vless
+    name: 俄罗斯(TG:@tccjd) (10)
+    server: 178.248.236.229
+    port: 443
+    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 144.hexdey.com
+    sni: 144.hexdey.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
+      short-id: d05a120d3506d2cc
+  - type: vless
+    name: 德国(TG:@tccjd) (2)
+    server: 109.176.202.177
+    port: 443
+    uuid: 5f06d628-56ac-49d0-ad60-99f185796a19
+    udp: true
+    tls: true
+    servername: delivery.mp.microsoft.com
+    sni: delivery.mp.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 4YuPm6_B_Aa9Um70LtKFnVfA_F8uiwwmXChE_pyXjX8
+      short-id: ec77cd113fc57140
+  - type: vless
+    name: 印度(TG:@tccjd) (2)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 意大利(TG:@tccjd) (21)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 意大利(TG:@tccjd) (22)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 意大利(TG:@tccjd) (23)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 瑞士(TG:@tccjd)
+    server: 193.124.94.153
+    port: 443
+    uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: promo-digital.wb.ru
+    sni: promo-digital.wb.ru
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils
+      short-id: 4e9b7a1c5f3d2e68
+  - type: vless
+    name: 意大利(TG:@tccjd) (24)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 瑞典(TG:@tccjd)
+    server: 2.26.124.209
+    port: 443
+    uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gateway.icloud.com
+    sni: gateway.icloud.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: aykMwW19tGa685HLa9yI8FDTH567ovT4KipCSUHEySk
+      short-id: "54325343"
+  - type: vless
+    name: 美国(TG:@tccjd) (24)
+    server: 179.253.80.135
+    port: 443
+    uuid: 8786e3f7-8cac-4a17-a555-f3845291a476
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: se.waterof.shop
+    sni: se.waterof.shop
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: OZEdJ7M0PBA7Np0hdAiHRLDTN9cAiWM2o-8t9nVyOlQ
+  - type: vless
+    name: 意大利(TG:@tccjd) (25)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 格鲁吉亚(TG:@tccjd)
+    server: 185.104.192.15
+    port: 443
+    uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6583f4t.ge2.h1clayd.shop
+    sni: 6583f4t.ge2.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: edge
+    reality-opts:
+      public-key: xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM
+      short-id: 83c407fc48bbc706
   - type: vless
     name: 台湾(TG:@tccjd)
     server: free.fugui.lol
     port: 19482
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: 爱尔兰(TG:@tccjd)
+    server: 83.141.70.167
+    port: 443
+    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ch.primarymaster.online
+    sni: ch.primarymaster.online
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+      short-id: 8b8dd8a1c0c468d3
+  - type: vless
+    name: 爱尔兰(TG:@tccjd) (2)
+    server: 83.141.92.168
+    port: 443
+    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: sladovna.russianpiwo.fun
+    sni: sladovna.russianpiwo.fun
+    skip-cert-verify: false
+    reality-opts:
+      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+      short-id: 7a7d19880a9ee786
+  - type: vless
+    name: 荷兰(TG:@tccjd) (5)
+    server: ba8645t.us3.h1clayd.click
+    port: 443
+    uuid: 0147d4ec-1a04-49f5-b4d2-b8ef2f58eb6e
+    udp: true
+    tls: true
+    servername: ba8645t.us3.h1clayd.click
+    sni: ba8645t.us3.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: Ssdhc_02_AN6iaO5iKDF8-18rvEUjaRspj-cW92N91U
+      short-id: e5c491b900880eb5
+  - type: vless
+    name: 美国(TG:@tccjd) (25)
+    server: 45.92.143.2
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: f309e0t.fi24.h1clayd.shop
+    sni: f309e0t.fi24.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: 6fddab1e1e358290
+  - type: vless
+    name: 尼日尔(TG:@tccjd)
+    server: 196.196.148.211
+    port: 443
+    uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6583f4t.ge2.h1clayd.shop
+    sni: 6583f4t.ge2.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM
+      short-id: 83c407fc48bbc706
+  - type: vless
+    name: 美国(TG:@tccjd) (26)
+    server: free.fugui.lol
+    port: 47396
     uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
     flow: xtls-rprx-vision
     udp: true
@@ -1008,7 +2283,7 @@ proxies:
     name: 台湾(TG:@tccjd) (2)
     server: free.fugui.lol
     port: 19482
-    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
     flow: xtls-rprx-vision
     udp: true
     tls: true
@@ -1030,24 +2305,957 @@ proxies:
     servername: swdist.apple.com
     sni: swdist.apple.com
     skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: 尼日尔(TG:@tccjd) (2)
+    server: 196.196.148.90
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 7aa271t.es9.h1clayd.click
+    sni: 7aa271t.es9.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+      short-id: 42426c882c5fcd41
+  - type: vless
+    name: 土耳其(TG:@tccjd)
+    server: 87.120.106.21
+    port: 443
+    uuid: f4435f63-74a5-4408-9b4b-8f945a90b784
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    sni: worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: 土耳其(TG:@tccjd) (2)
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: f4435f63-74a5-4408-9b4b-8f945a90b784
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    sni: worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: 土耳其(TG:@tccjd) (3)
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: bc4bac0b-01a6-4c78-9e82-63e0bdb3d87d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: my.worldoftanks.com
+    sni: my.worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: 台湾(TG:@tccjd) (4)
+    server: free.fugui.lol
+    port: 62015
+    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
     client-fingerprint: ios
     reality-opts:
       public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
       short-id: fa514b83
   - type: vless
-    name: 英国(TG:@tccjd) (2)
-    server: 136.148.83.71
+    name: 爱尔兰(TG:@tccjd) (3)
+    server: 83.141.73.90
     port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
     udp: true
     tls: true
-    servername: wccfu-ru-79dc.my-fade.cloud
-    sni: wccfu-ru-79dc.my-fade.cloud
+    servername: e293c7t.us6.h1clayd.click
+    sni: e293c7t.us6.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+      short-id: 449f801b009f33f4
+  - type: vless
+    name: 罗马尼亚(TG:@tccjd)
+    server: 103.76.130.155
+    port: 443
+    uuid: 09cf3270-bf1a-42fd-b70b-4b41a6ca25a3
+    udp: true
+    tls: true
+    servername: ge1.jetservaki.fit
+    sni: ge1.jetservaki.fit
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: qYmjDdoe-W9e55-Rs6u_G4HCHMk31G_qj0t1Q4_BcUg
+      short-id: 884b938083b628d2
+    network: grpc
+    grpc-opts:
+      grpc-service-name: grpc
+  - type: vless
+    name: 荷兰(TG:@tccjd) (6)
+    server: 13.141.36.43
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 31b300t.nl18.h1clayd.click
+    sni: 31b300t.nl18.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: KL_OXi6x4KXO7T4xJGhA83SJtXyWXIbskbuGpIcefWY
+      short-id: 6a9539c48b9dbf87
+  - type: vless
+    name: 美国(TG:@tccjd) (27)
+    server: 66.253.5.140
+    port: 443
+    uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.latimes.com
+    sni: www.latimes.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
+      short-id: d0dc4dceed180046
+  - type: vless
+    name: 美国(TG:@tccjd) (28)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 印度(TG:@tccjd) (3)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: 美国(TG:@tccjd) (29)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 美国(TG:@tccjd) (30)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 美国(TG:@tccjd) (31)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: 西班牙(TG:@tccjd) (5)
+    server: 196.196.148.90
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 7aa271t.es9.h1clayd.click
+    sni: 7aa271t.es9.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+      short-id: 42426c882c5fcd41
+  - type: vless
+    name: 美国(TG:@tccjd) (32)
+    server: 83.141.73.90
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e293c7t.us6.h1clayd.click
+    sni: e293c7t.us6.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+      short-id: 449f801b009f33f4
+  - type: vless
+    name: (TG:@tccjd)美国
+    server: 66.253.5.140
+    port: 443
+    uuid: a3539939-c3f7-4d9e-a373-55bb3591f035
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.latimes.com
+    sni: www.latimes.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: z1WoBfyDtZcI4DNXp4EA32NQl7n0s44QM9xoGY4S6CY
+      short-id: d0dc4dceed180046
+  - type: vless
+    name: (TG:@tccjd) 中国台湾
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: (TG:@tccjd) 美国 (2)
+    server: 47.251.163.147
+    port: 443
+    uuid: 0aa4c943-cb18-4c8c-80be-34424b93ee29
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: MMrWC_Whh5pSNr4KM9D7X8FqLHsvdIt7qBk44mP2OVA
+      short-id: d981ca1f40d41290
+  - type: vless
+    name: (TG:@tccjd) 美国 (3)
+    server: piracy-android.video-streams.org
+    port: 443
+    uuid: 909259b0-0a30-4ef5-bfd8-5ffe5d99cb56
+    udp: true
+    tls: true
+    servername: piracy-android.video-streams.org
+    sni: piracy-android.video-streams.org
+    skip-cert-verify: false
+    alpn:
+      - http/1.1
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: piracy-android.video-streams.org
+  - type: vless
+    name: (TG:@tccjd)美国 (2)
+    server: vless2.gem-audio2.us.ci
+    port: 443
+    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    udp: true
+    tls: true
+    servername: vless2.gem-audio2.us.ci
+    sni: vless2.gem-audio2.us.ci
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+  - type: vless
+    name: (TG:@tccjd)中国台湾
+    server: free.fugui.lol
+    port: 51283
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: (TG:@tccjd)美国 (3)
+    server: vless2.gem-audio2.us.ci
+    port: 443
+    uuid: f14f0e7d-bcb0-416b-855a-17344b0242b9
+    udp: true
+    tls: true
+    servername: vless2.gem-audio2.us.ci
+    sni: vless2.gem-audio2.us.ci
+    skip-cert-verify: false
+    network: ws
+    ws-opts:
+      path: /fp=chrome
+  - type: vless
+    name: (TG:@tccjd)美国 (4)
+    server: 153.56.231.182
+    port: 443
+    uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+    udp: true
+    tls: true
+    servername: 21fe89t.de35.h1clayd.shop
+    sni: 21fe89t.de35.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: h2M18On2dp9syLnPQJ0-sMvN1RBQNdGh5I8hQEWR4Do
+      short-id: e8ad90b7cad2ed75
+  - type: vless
+    name: (TG:@tccjd)美国 (5)
+    server: 209.50.50.174
+    port: 443
+    uuid: 41b8b7e5-17bc-496e-a725-125545bb2c57
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18
+      short-id: "12"
+  - type: vless
+    name: (TG:@tccjd)伊朗
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: (TG:@tccjd) 美国 (4)
+    server: 209.50.50.174
+    port: 443
+    uuid: 41b8b7e5-17bc-496e-a725-125545bb2c57
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.microsoft.com
+    sni: www.microsoft.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18
+      short-id: "12"
+  - type: vless
+    name: (TG:@tccjd) 伊朗
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (2)
+    server: 31.58.234.250
+    port: 443
+    uuid: 51e02821-cf0f-48d2-800f-0b6fb0bca99b
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: nl1.starisix2026.top
+    sni: nl1.starisix2026.top
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: osmv_68hih_V_A_ptwQj_TVmdj8ayt_chDCZdj1DrS4
+      short-id: f1a5e1d9
+  - type: vless
+    name: (TG:@tccjd) 以色列
+    server: 45.145.56.191
+    port: 443
+    uuid: a184841a-15ac-49c1-a8b2-43a3867cd202
+    udp: true
+    tls: true
+    servername: 45.145.56.78
+    sni: 45.145.56.78
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts: {}
+  - type: vless
+    name: (TG:@tccjd)英国
+    server: 144.124.239.24
+    port: 8443
+    uuid: 99522656-0771-4232-9a01-34ed4df2fe3d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: github.com
+    sni: github.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: HP-iY9BWeI90J_KLTl-I54RyNbp0-Xgsk36gGU9TkUg
+      short-id: c55c5e
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (3)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: (TG:@tccjd) 俄罗斯
+    server: 193.124.94.153
+    port: 443
+    uuid: 89f55644-6d2c-4e65-8cab-ff72f2d78746
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: promo-digital.wb.ru
+    sni: promo-digital.wb.ru
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: lxTQST37knG1eCPA0UscdPHzTmSnMgito5r4o0vZils
+      short-id: 4e9b7a1c5f3d2e68
+  - type: vless
+    name: (TG:@tccjd)俄罗斯
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (4)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (5)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: random
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: (TG:@tccjd)俄罗斯 (2)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: (TG:@tccjd)伊朗 (2)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: (TG:@tccjd) 俄罗斯 (2)
+    server: 185.134.203.106
+    port: 443
+    uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 1.3.3.7
+    sni: 1.3.3.7
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+      short-id: db04ce8bdb8900f1
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (6)
+    server: 217.60.57.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: glyphs.larchstatic.com
+    sni: glyphs.larchstatic.com
+    skip-cert-verify: false
+    reality-opts:
+      public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+      short-id: c41e35299956dfb4
+  - type: vless
+    name: (TG:@tccjd) 瑞典
+    server: 159.194.197.39
+    port: 8443
+    uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+    udp: true
+    tls: true
+    servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    sni: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+  - type: vless
+    name: (TG:@tccjd)爱尔兰
+    server: 83.141.92.168
+    port: 443
+    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: sladovna.russianpiwo.fun
+    sni: sladovna.russianpiwo.fun
+    skip-cert-verify: false
+    reality-opts:
+      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+      short-id: 7a7d19880a9ee786
+  - type: vless
+    name: (TG:@tccjd) 伊朗 (7)
+    server: 31.58.212.76
+    port: 8443
+    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: frames.larchstatic.com
+    sni: frames.larchstatic.com
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
+      short-id: 8c5d1aac44870976
+  - type: vless
+    name: (TG:@tccjd) 爱尔兰
+    server: 83.141.70.167
+    port: 443
+    uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: ch.primarymaster.online
+    sni: ch.primarymaster.online
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+      short-id: 8b8dd8a1c0c468d3
+  - type: vless
+    name: (TG:@tccjd) 瑞典 (2)
+    server: 159.194.197.39
+    port: 8443
+    uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+    udp: true
+    tls: true
+    servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    sni: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
     skip-cert-verify: false
     client-fingerprint: qq
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
   - type: vless
-    name: 美国(TG:@tccjd) (9)
-    server: 162.35.101.177
+    name: (TG:@tccjd) 瑞典 (3)
+    server: 159.194.197.39
+    port: 8443
+    uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+    udp: true
+    tls: true
+    servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    sni: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    skip-cert-verify: false
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+  - type: vless
+    name: (TG:@tccjd) 瑞典 (4)
+    server: 159.194.197.39
+    port: 8443
+    uuid: f292f543-0e0c-4e36-9b38-970c50dac445
+    udp: true
+    tls: true
+    servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    sni: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
+    skip-cert-verify: false
+    alpn:
+      - h2
+    client-fingerprint: chrome
+    network: grpc
+    grpc-opts:
+      grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
+  - type: vless
+    name: (TG:@tccjd) 中国台湾 (2)
+    server: free.fugui.lol
+    port: 19482
+    uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: ios
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: (TG:@tccjd) 美国 (5)
+    server: 137.175.6.15
+    port: 443
+    uuid: 2ff1811e-b948-43c4-8f43-2f0f004ced75
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: www.apple.com
+    sni: www.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+      short-id: 757dc37bbfc27a79
+  - type: vless
+    name: (TG:@tccjd) 中国台湾 (3)
+    server: free.fugui.lol
+    port: 19482
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: YouTube顺丰资源 美国
+    server: 8a2e72t.nl11.h1clayd.click
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 8a2e72t.nl11.h1clayd.click
+    sni: 8a2e72t.nl11.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: VZS639V1i-35g7VXb9EoTYL-Srm7858sxcvFAunncmA
+      short-id: 8d0d0679f42ffd98
+  - type: vless
+    name: (TG:@tccjd)源 美国
+    server: 45.92.143.2
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: f309e0t.fi24.h1clayd.shop
+    sni: f309e0t.fi24.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: safari
+    reality-opts:
+      public-key: tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU
+      short-id: 6fddab1e1e358290
+  - type: vless
+    name: (TG:@tccjd) 爱尔兰 (2)
+    server: 83.141.73.90
+    port: 443
+    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: e293c7t.us6.h1clayd.click
+    sni: e293c7t.us6.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+      short-id: 449f801b009f33f4
+  - type: vless
+    name: (TG:@tccjd) 西班牙
+    server: 196.196.148.90
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 7aa271t.es9.h1clayd.click
+    sni: 7aa271t.es9.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
+      short-id: 42426c882c5fcd41
+  - type: vless
+    name: (TG:@tccjd) 保加利亚
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: f4435f63-74a5-4408-9b4b-8f945a90b784
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    sni: worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: (TG:@tccjd) 中国台湾 (4)
+    server: free.fugui.lol
+    port: 47396
+    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: swdist.apple.com
+    sni: swdist.apple.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
+      short-id: fa514b83
+  - type: vless
+    name: (TG:@tccjd) 俄罗斯 (3)
+    server: 82.202.139.118
+    port: 443
+    uuid: bbc8e4ce-0e3f-4ba7-b9b4-1d0ac34e83dc
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: fi2.stich.my
+    sni: fi2.stich.my
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: Y07ggJqQKTBrqbeLvMqqX2FwR4bsYaC16qtMA1x4QhU
+      short-id: 305321c34191f1f3
+  - type: vless
+    name: (TG:@tccjd)保加利亚
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: efed9d62-5c7c-4b97-b290-f3d2dcf1e6a0
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: samoanews.com
+    sni: samoanews.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: (TG:@tccjd)西班牙 (2)
+    server: 196.196.149.18
+    port: 443
+    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 4935e4t.de25.h1clayd.click
+    sni: 4935e4t.de25.h1clayd.click
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+      short-id: 6976d670818644cc
+  - type: vless
+    name: (TG:@tccjd)保加利亚 (2)
+    server: 87.120.106.21
+    port: 443
+    uuid: f4435f63-74a5-4408-9b4b-8f945a90b784
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: worldoftanks.com
+    sni: worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: (TG:@tccjd)保加利亚 (3)
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: 4512c397-4d2a-42d2-81a6-54bf3cd0c718
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: gofuture.games
+    sni: gofuture.games
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: (TG:@tccjd) 西班牙 (2)
+    server: 196.196.148.211
+    port: 443
+    uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: 6583f4t.ge2.h1clayd.shop
+    sni: 6583f4t.ge2.h1clayd.shop
+    skip-cert-verify: false
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: xqehLZqTiz95Kl9cwjKj3B4YHfDUYPM0f3HCgDhD3TM
+      short-id: 83c407fc48bbc706
+  - type: vless
+    name: (TG:@tccjd)爱尔兰 (2)
+    server: 83.141.92.168
+    port: 443
+    uuid: a7595994-695d-484e-bfcb-e9fbb73cfa39
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: sladovna.russianpiwo.fun
+    sni: sladovna.russianpiwo.fun
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: kpQWnVk3fEJXfPGFsMerUoPV_ZqUJUJFRnF1FvKyhRY
+      short-id: 7a7d19880a9ee786
+  - type: vless
+    name: (TG:@tccjd) 保加利亚 (2)
+    server: brooded-plod.sports-streams.org
+    port: 443
+    uuid: bc4bac0b-01a6-4c78-9e82-63e0bdb3d87d
+    flow: xtls-rprx-vision
+    udp: true
+    tls: true
+    servername: my.worldoftanks.com
+    sni: my.worldoftanks.com
+    skip-cert-verify: false
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  - type: vless
+    name: (TG:@tccjd)美国 (6)
+    server: 153.56.230.6
     port: 443
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     udp: true
@@ -1063,663 +3271,49 @@ proxies:
     grpc-opts:
       grpc-service-name: 99f2107b03f8
   - type: vless
-    name: 英国(TG:@tccjd) (3)
-    server: 136.148.83.70
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: aszbk-ru-78dc.my-fade.cloud
-    sni: aszbk-ru-78dc.my-fade.cloud
-    skip-cert-verify: false
-    client-fingerprint: qq
-  - type: vless
-    name: 美国(TG:@tccjd) (10)
-    server: 129.153.71.28
-    port: 28863
-    uuid: b3a15df4-c8ad-4e98-b427-7a679aee2b18
-    udp: true
-    tls: true
-    servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-    sni: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /@Marisa_kristi
-      headers:
-        Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
-  - type: vless
-    name: 芬兰(TG:@tccjd)
-    server: 2.29.62.181
-    port: 443
-    uuid: b63bc3fe-8852-4ead-8d25-8d8d5bae79ae
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: api.steampowered.com
-    sni: api.steampowered.com
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: 4hAezOnHPiz2LUH0NBpS7KmGVd7-AyOODfHWwyQ50kM
-      short-id: fdea6c48da968d75
-  - type: vless
-    name: 芬兰 (TG:@tccjd)
-    server: 95.216.182.174
-    port: 443
-    uuid: dc8e0f03-beda-4101-84b4-1b6c84f6dbec
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-    sni: www.cloudflare.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc
-      short-id: 29b55f87
-  - type: vless
-    name: 中国(TG:@tccjd)
-    server: free.fugui.lol
-    port: 47396
-    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: swdist.apple.com
-    sni: swdist.apple.com
-    skip-cert-verify: false
-    client-fingerprint: ios
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-  - type: vless
-    name: 荷兰(TG:@tccjd)
-    server: 185.141.34.93
-    port: 443
-    uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: static.lormit.digital
-    sni: static.lormit.digital
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-      short-id: 9f07e56cfce2b9a3
-  - type: vless
-    name: 德国(TG:@tccjd) (2)
-    server: 92.118.206.218
-    port: 8443
-    uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: dur.sky-vault.top
-    sni: dur.sky-vault.top
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI
-      short-id: 3cbc3d737fb9c4af
-  - type: vless
-    name: 日本(TG:@tccjd) (2)
-    server: jp2music.xyy123.win
-    port: 443
-    uuid: 8816de02-ceeb-4155-a539-074e8de44ee6
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: us.amazon.com
-    sni: us.amazon.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: GeKuYNeAqQQkTN9OMJxXA9I-rXs7IiGh4Sl82crCITc
-      short-id: 253e450553a2
-  - type: vless
-    name: 俄罗斯(TG:@tccjd) (2)
-    server: 178.248.236.229
-    port: 443
-    uuid: a71d6c6d-c95e-4ec1-a892-22e21733bf09
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 144.hexdey.com
-    sni: 144.hexdey.com
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: _3mkK8SY6YVqws73SUVPKL77tzxDVNUt4ag9J9ec-D0
-      short-id: d05a120d3506d2cc
-  - type: vless
-    name: 加拿大(TG:@tccjd)
-    server: quirivoo.ir
-    port: 2052
-    uuid: dc780059-8b89-42d1-94eb-1c1d1bbbdd2f
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: quirivoo.ir
-  - type: vless
-    name: 中国(TG:@tccjd) (2)
-    server: free.fugui.lol
-    port: 19482
-    uuid: 36edddde-95f7-4f30-966e-6c19c737ef55
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: swdist.apple.com
-    sni: swdist.apple.com
-    skip-cert-verify: false
-    client-fingerprint: ios
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-  - type: vless
-    name: 中国(TG:@tccjd) (3)
-    server: free.fugui.lol
-    port: 19482
-    uuid: a76b07ff-6fde-48d3-9c00-17a17ec3850d
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: swdist.apple.com
-    sni: swdist.apple.com
-    skip-cert-verify: false
-    client-fingerprint: ios
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-  - type: vless
-    name: 俄罗斯(TG:@tccjd) (3)
-    server: 85.8.201.186
-    port: 443
-    uuid: 7aa77858-f235-0004-9434-7ab060848b17
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: cdn.mornismp.ru
-    sni: cdn.mornismp.ru
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-  - type: vless
-    name: 英国(TG:@tccjd) (4)
-    server: 136.148.83.71
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: wccfu-ru-79dc.my-fade.cloud
-    sni: wccfu-ru-79dc.my-fade.cloud
-    skip-cert-verify: false
-  - type: vless
-    name: 英国(TG:@tccjd) (5)
-    server: 136.148.83.70
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: aszbk-ru-78dc.my-fade.cloud
-    sni: aszbk-ru-78dc.my-fade.cloud
-    skip-cert-verify: false
-    client-fingerprint: qq
-  - type: vless
-    name: 伊朗(TG:@tccjd)
-    server: ns2.irts.lol
-    port: 443
-    uuid: ff1906a5-a446-44e4-8e72-4e2d61775fa0
-    udp: true
-    tls: true
-    servername: ns2.irts.lol
-    sni: ns2.irts.lol
-    skip-cert-verify: false
-    client-fingerprint: chrome
-  - type: vless
-    name: 俄罗斯 (TG:@tccjd)
-    server: 136.148.83.70
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: aszbk-ru-78dc.my-fade.cloud
-    sni: aszbk-ru-78dc.my-fade.cloud
-    skip-cert-verify: false
-    client-fingerprint: qq
-  - type: vless
-    name: 美国(TG:@tccjd) (11)
-    server: 162.35.101.177
+    name: (TG:@tccjd) 西班牙 (3)
+    server: 196.196.148.85
     port: 443
     uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     udp: true
     tls: true
-    servername: 0592efg.us8.h1clayd.click
-    sni: 0592efg.us8.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-      short-id: bd8f712209a9c283
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 99f2107b03f8
-  - type: vless
-    name: 俄罗斯(TG:@tccjd) (4)
-    server: 136.148.83.70
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: aszbk-ru-78dc.my-fade.cloud
-    sni: aszbk-ru-78dc.my-fade.cloud
-    skip-cert-verify: false
-    client-fingerprint: chrome
-  - type: vless
-    name: 中国(TG:@tccjd) (4)
-    server: free.fugui.lol
-    port: 19482
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: swdist.apple.com
-    sni: swdist.apple.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: fa514b83
-  - type: vless
-    name: 荷兰(TG:@tccjd) (2)
-    server: 13.141.36.63
-    port: 443
-    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 4935e4t.de25.h1clayd.click
-    sni: 4935e4t.de25.h1clayd.click
+    servername: 5d0319t.nl7.h1clayd.click
+    sni: 5d0319t.nl7.h1clayd.click
     skip-cert-verify: false
     client-fingerprint: firefox
     reality-opts:
-      public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-      short-id: 6976d670818644cc
-  - type: vless
-    name: 荷兰(TG:@tccjd) (3)
-    server: 13.141.36.63
-    port: 443
-    uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: 4935e4t.de25.h1clayd.click
-    sni: 4935e4t.de25.h1clayd.click
-    skip-cert-verify: false
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-      short-id: 6976d670818644cc
-  - type: vless
-    name: (TG:@tccjd)伊朗
-    server: hw8.iranichergh.com
-    port: 993
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    udp: true
-    tls: true
-    servername: hw8.iranichergh.com.
-    sni: hw8.iranichergh.com.
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-  - type: vless
-    name: (TG:@tccjd)伊朗 (2)
-    server: hw8.iranichergh.com
-    port: 993
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    udp: true
-    tls: true
-    servername: hw8.iranichergh.com.
-    sni: hw8.iranichergh.com.
-    skip-cert-verify: false
-    alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-  - type: vless
-    name: (TG:@tccjd) 伊朗 (2)
-    server: hw8.iranichergh.com
-    port: 993
-    uuid: 978d2a58-bd01-4b61-b953-dc8e66728460
-    udp: true
-    tls: true
-    servername: hw8.iranichergh.com.
-    sni: hw8.iranichergh.com.
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /
-  - type: vless
-    name: (TG:@tccjd) 土耳其
-    server: 185.141.34.93
-    port: 443
-    uuid: 9c69546a-e435-4037-bc63-f9e5829a8be3
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: static.lormit.digital
-    sni: static.lormit.digital
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: k_DjUz2cP6QGuDVwyvTrk3QTuJVntXCPjxJmO-UZchI
-      short-id: 9f07e56cfce2b9a3
-  - type: vless
-    name: (TG:@tccjd) 英国
-    server: 2.26.251.236
-    port: 443
-    uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mental-deprivation.ru
-    sni: mental-deprivation.ru
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-      short-id: 4ff31b18d1bd8227
-  - type: vless
-    name: (TG:@tccjd)芬兰
-    server: 95.216.182.174
-    port: 443
-    uuid: dc8e0f03-beda-4101-84b4-1b6c84f6dbec
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-    sni: www.cloudflare.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    reality-opts:
-      public-key: K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc
-      short-id: 29b55f87
-  - type: vless
-    name: (TG:@tccjd) 美国 (2)
-    server: quirivoo.ir
-    port: 2052
-    uuid: dc780059-8b89-42d1-94eb-1c1d1bbbdd2f
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /
-      headers:
-        Host: quirivoo.ir
-  - type: vless
-    name: (TG:@tccjd) 英国 (2)
-    server: 85.8.201.186
-    port: 443
-    uuid: 7aa77858-f235-0004-9434-7ab060848b17
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: cdn.mornismp.ru
-    sni: cdn.mornismp.ru
-    skip-cert-verify: false
-    alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: firefox
-  - type: vless
-    name: (TG:@tccjd) 英国 (3)
-    server: 85.8.201.186
-    port: 443
-    uuid: 7aa77858-f235-0001-9434-7ab060848b17
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: cdn.mornismp.ru
-    sni: cdn.mornismp.ru
-    skip-cert-verify: false
-  - type: vless
-    name: (TG:@tccjd) 英国 (4)
-    server: 136.148.83.70
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: aszbk-ru-78dc.my-fade.cloud
-    sni: aszbk-ru-78dc.my-fade.cloud
-    skip-cert-verify: false
-  - type: vless
-    name: (TG:@tccjd) 英国 (5)
-    server: 136.148.83.71
-    port: 443
-    uuid: 00000000-0000-0001-0000-000000000000
-    udp: true
-    tls: true
-    servername: wccfu-ru-79dc.my-fade.cloud
-    sni: wccfu-ru-79dc.my-fade.cloud
-    skip-cert-verify: false
-  - type: vless
-    name: (TG:@tccjd) 英国 (6)
-    server: 2.26.251.236
-    port: 443
-    uuid: c16e8cdb-65dd-4049-bc65-14c051b8a6c6
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: mental-deprivation.ru
-    sni: mental-deprivation.ru
-    skip-cert-verify: false
-    reality-opts:
-      public-key: 1iVMMhJZgXHRY7tRlR-1kypF0YeaBcB7EjcfHRsYZX4
-      short-id: 4ff31b18d1bd8227
-  - type: vless
-    name: (TG:@tccjd) 美国 (3)
-    server: logout.spacecdn.ir
-    port: 1926
-    uuid: 4fdf9cd1-b7cf-4989-9d3a-63e4efb2b4b3
-    flow: xtls-rprx-vision
-    udp: true
-    tls: true
-    servername: login.zanjanphone.ir
-    sni: login.zanjanphone.ir
-    skip-cert-verify: false
-    client-fingerprint: chrome
-    network: ws
-    ws-opts:
-      path: /user
-      headers:
-        Host: login.zanjanphone.ir
+      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+      short-id: 361d0dd59c70516f
   - type: trojan
-    name: 🇭🇰 香港 | HKG (2)
-    server: 56e1f.cloudflare.182682.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
+    name: 🇸🇬 新加坡 | SGP (5)
+    server: www.wto.org
+    port: 8443
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
     udp: true
     tls: true
-    servername: hkk-1-8hhh.ccc3cosmo.top
-    sni: hkk-1-8hhh.ccc3cosmo.top
+    servername: jiangjc.pages.dev
+    sni: jiangjc.pages.dev
     skip-cert-verify: false
-  - type: trojan
-    name: 🇲🇾 马来西亚 | MYS
-    server: 3456f1.cloudflare.182682.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: 44-ml-1.ccc4vortex.top
-    sni: 44-ml-1.ccc4vortex.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 🇲🇾 马来西亚 | MYS (2)
-    server: 34651e.cf.877774.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: 44-ml-1.ccc4vortex.top
-    sni: 44-ml-1.ccc4vortex.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 🇹🇼 🇨🇳 台湾 | TWN
-    server: t2w2t2w2.bpca2026.top
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: t2w2t2w2.bpca2026.top
-    sni: t2w2t2w2.bpca2026.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 🇬🇧 英国 | GBR
-    server: eukhost.com
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: 0o3vr2n5k2.bpuk2026.top
-    sni: 0o3vr2n5k2.bpuk2026.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 🇺🇸 美国 | USA (10)
-    server: 44tgt5.cloudflare.182682.xyz
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: uuu-3-8uuu.ccc3cosmo.top
-    sni: uuu-3-8uuu.ccc3cosmo.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 🇲🇾 马来西亚 | MYS (3)
-    server: 23.227.38.61
-    port: 443
-    password: 531d9e93-53be-4f05-a9c1-33490d4da2f3
-    udp: true
-    tls: true
-    servername: 44-ml-1.ccc4vortex.top
-    sni: 44-ml-1.ccc4vortex.top
-    skip-cert-verify: false
-  - type: trojan
-    name: 美国(TG:@tccjd) (12)
-    server: ipfast.kingmna.com
-    port: 443
-    password: Z-jckziI1rW4yrUMorrv0Q
-    udp: true
-    tls: true
-    servername: cdn.akamai.steamstatic.com
-    sni: cdn.akamai.steamstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-      headers:
-        Host: looazzboijji.global.ssl.fastly.net.
-  - type: trojan
-    name: 美国(TG:@tccjd) (13)
-    server: ipfast.kingmna.com
-    port: 443
-    password: Z-jckziI1rW4yrUMorrv0Q
-    udp: true
-    tls: true
-    servername: cdn.akamai.steamstatic.com
-    sni: cdn.akamai.steamstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-      headers:
-        Host: looasaaaboijji.global.ssl.fastly.net.
-  - type: trojan
-    name: 美国(TG:@tccjd) (14)
-    server: ipfast.kingmna.com
-    port: 443
-    password: Z-jckziI1rW4yrUMorrv0Q
-    udp: true
-    tls: true
-    servername: cdn.akamai.steamstatic.com
-    sni: cdn.akamai.steamstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-      headers:
-        Host: looaboi4jji.global.ssl.fastly.net.
-  - type: trojan
-    name: 美国(TG:@tccjd) (15)
-    server: ipfast.kingmna.com
-    port: 443
-    password: Z-jckziI1rW4yrUMorrv0Q
-    udp: true
-    tls: true
-    servername: cdn.akamai.steamstatic.com
-    sni: cdn.akamai.steamstatic.com
-    skip-cert-verify: false
-    network: ws
-    ws-opts:
-      path: /TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER
-      headers:
-        Host: looasaaa2boijji.global.ssl.fastly.net
   - type: hysteria2
-    name: 阿联酋(TG:@tccjd)
-    server: uk-tube-01.stre4m.net
-    port: 13337
-    password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+    name: 美国(TG:@tccjd) (33)
+    server: 5.180.27.81
+    port: 443
+    password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
     udp: true
-    servername: mother-earth.fyi
-    sni: mother-earth.fyi
+    servername: n51.neproxy.net
+    sni: n51.neproxy.net
+    skip-cert-verify: false
+  - type: hysteria2
+    name: 哈萨克斯坦(TG:@tccjd)
+    server: 5.180.27.81
+    port: 443
+    password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
+    udp: true
+    servername: n51.neproxy.net
+    sni: n51.neproxy.net
     skip-cert-verify: false
   - type: wireguard
-    name: 美国(TG:@tccjd) (16)
-    server: 188.114.97.6
-    port: 7281
-    password: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    private-key: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    mtu: 1420
-  - type: wireguard
-    name: 美国(TG:@tccjd) (17)
-    server: 8.6.112.175
-    port: 903
-    password: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    mtu: 1280
-  - type: wireguard
-    name: 美国(TG:@tccjd) (18)
-    server: 188.114.97.6
-    port: 7281
-    password: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
-    udp: true
-    tls: false
-    skip-cert-verify: false
-    private-key: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
-    public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
-    mtu: 1420
-  - type: wireguard
-    name: 美国(TG:@tccjd) (19)
+    name: 美国(TG:@tccjd) (34)
     server: 188.114.97.168
     port: 1018
     password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
@@ -1730,7 +3324,7 @@ proxies:
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     mtu: 1280
   - type: wireguard
-    name: 美国(TG:@tccjd) (20)
+    name: 美国(TG:@tccjd) (35)
     server: 188.114.97.168
     port: 1018
     password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
@@ -1741,7 +3335,7 @@ proxies:
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     mtu: 1280
   - type: wireguard
-    name: 美国(TG:@tccjd) (21)
+    name: 美国(TG:@tccjd) (36)
     server: 188.114.97.6
     port: 7281
     password: mNL2pg8LMMi2bIjoSR0fRSL6QO1BMvfsr8/Zog6ZW0c=
@@ -1752,58 +3346,16 @@ proxies:
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     mtu: 1420
   - type: wireguard
-    name: 美国(TG:@tccjd) (22)
-    server: 8.6.112.175
-    port: 903
-    password: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+    name: 美国(TG:@tccjd) (37)
+    server: 188.114.97.168
+    port: 1018
+    password: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
     udp: true
     tls: false
     skip-cert-verify: false
-    private-key: 2PdIoQgtmQ11bJCJey7+EcIw05fiNwSz8Z60DcXw/Xc=
+    private-key: oIJI1bYivodfQPsjpa8/X74YOPBkN9tS50Z0QVVdSFo=
     public-key: bmXOC+F1FxEMF9dyiK2H5/1SUtzH0JuVo51h2wPfgyo=
     mtu: 1280
-  - type: anytls
-    name: 香港(TG:@tccjd)
-    server: 5641sdds.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    udp: true
-    tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
-    skip-cert-verify: false
-    client-fingerprint: chrome
-  - type: anytls
-    name: 台湾(TG:@tccjd) (4)
-    server: rtifgjdr.df6h451rh.xin
-    port: 443
-    password: 2902c46c8493
-    udp: true
-    tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
-    skip-cert-verify: false
-  - type: anytls
-    name: 香港(TG:@tccjd) (2)
-    server: ibsdsf.df6h451rh.xin
-    port: 443
-    password: 2902c46c8493
-    udp: true
-    tls: true
-    servername: docs.microsoft.com
-    sni: docs.microsoft.com
-    skip-cert-verify: false
-    client-fingerprint: chrome
-  - type: anytls
-    name: 德国(TG:@tccjd) (3)
-    server: sdf65h46wr.df6h451rh.xin
-    port: 443
-    password: 0324fbc29561
-    udp: true
-    tls: true
-    servername: images.ctfassets.net
-    sni: images.ctfassets.net
-    skip-cert-verify: false
 proxy-groups:
   - name: 🚀 节点选择
     type: select
@@ -1811,292 +3363,530 @@ proxy-groups:
       - ♻️ 自动选择
       - DIRECT
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
   - name: ♻️ 自动选择
     type: url-test
     proxies:
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
@@ -2107,588 +3897,1064 @@ proxy-groups:
       - ♻️ 自动选择
       - 🎯 全球直连
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
   - name: 📲 电报信息
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
   - name: Ⓜ️ 微软服务
     type: select
     proxies:
       - 🎯 全球直连
       - 🚀 节点选择
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
   - name: 🍎 苹果服务
     type: select
     proxies:
       - 🚀 节点选择
       - 🎯 全球直连
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
   - name: 🎯 全球直连
     type: select
     proxies:
@@ -2712,147 +4978,266 @@ proxy-groups:
       - 🎯 全球直连
       - ♻️ 自动选择
       - 🇺🇸 美国 | USA
-      - (TG:@tccjd) 伊朗
+      - 🇺🇸 美国 | USA (2)
+      - 🇺🇸 美国 | USA (3)
+      - 🇺🇸 美国 | USA (4)
+      - 西班牙(TG:@tccjd)
+      - 西班牙(TG:@tccjd) (2)
+      - (TG:@tccjd)中国香港
+      - (TG:@tccjd)中国香港 (2)
+      - (TG:@tccjd)西班牙
       - 🇮🇹 意大利 | ITA
       - 🇮🇹 意大利 | ITA (2)
       - 🇮🇹 意大利 | ITA (3)
-      - 🇮🇹 意大利 | ITA (4)
-      - 🇮🇹 意大利 | ITA (5)
       - 01(TG:@tccjd)
       - 02(TG:@tccjd)
       - 03(TG:@tccjd)
-      - 04(TG:@tccjd)
       - 01(TG:@tccjd) (2)
-      - 01(TG:@tccjd) (3)
       - 02(TG:@tccjd) (2)
       - 03(TG:@tccjd) (2)
-      - 04(TG:@tccjd) (2)
+      - 04(TG:@tccjd)
       - 05(TG:@tccjd)
       - 06(TG:@tccjd)
       - 07(TG:@tccjd)
       - 08(TG:@tccjd)
       - 09(TG:@tccjd)
+      - 10(TG:@tccjd)
+      - 11(TG:@tccjd)
+      - 12(TG:@tccjd)
+      - 13(TG:@tccjd)
+      - 14(TG:@tccjd)
+      - 15(TG:@tccjd)
+      - 16(TG:@tccjd)
+      - 17(TG:@tccjd)
+      - 18(TG:@tccjd)
+      - 19(TG:@tccjd)
+      - 20(TG:@tccjd)
+      - 21(TG:@tccjd)
+      - 22(TG:@tccjd)
+      - 01(TG:@tccjd) (3)
+      - 02(TG:@tccjd) (3)
+      - 03(TG:@tccjd) (3)
+      - 04(TG:@tccjd) (2)
+      - 05(TG:@tccjd) (2)
+      - 06(TG:@tccjd) (2)
+      - 07(TG:@tccjd) (2)
+      - 01(TG:@tccjd) (4)
+      - 02(TG:@tccjd) (4)
+      - 03(TG:@tccjd) (4)
+      - 04(TG:@tccjd) (3)
+      - 05(TG:@tccjd) (3)
+      - 06(TG:@tccjd) (3)
+      - 07(TG:@tccjd) (3)
+      - 08(TG:@tccjd) (2)
+      - 09(TG:@tccjd) (2)
+      - 10(TG:@tccjd) (2)
+      - 11(TG:@tccjd) (2)
+      - 12(TG:@tccjd) (2)
+      - 13(TG:@tccjd) (2)
+      - 新西兰(TG:@tccjd)
       - 美国(TG:@tccjd)
-      - 意大利(TG:@tccjd)
       - 美国(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd)
+      - 新西兰(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (2)
       - 意大利(TG:@tccjd) (3)
       - 意大利(TG:@tccjd) (4)
       - 意大利(TG:@tccjd) (5)
-      - 德国(TG:@tccjd)
+      - 意大利(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (8)
+      - 意大利(TG:@tccjd) (9)
+      - 意大利(TG:@tccjd) (10)
+      - 意大利(TG:@tccjd) (11)
+      - 意大利(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (4)
-      - 新西兰(TG:@tccjd)
+      - 美国(TG:@tccjd) (5)
+      - 意大利(TG:@tccjd) (13)
+      - 意大利(TG:@tccjd) (14)
+      - 意大利(TG:@tccjd) (15)
+      - 新西兰(TG:@tccjd) (3)
+      - 意大利(TG:@tccjd) (16)
+      - 意大利(TG:@tccjd) (17)
+      - 意大利(TG:@tccjd) (18)
+      - 意大利(TG:@tccjd) (19)
+      - 美国(TG:@tccjd) (6)
+      - 意大利(TG:@tccjd) (20)
+      - 美国(TG:@tccjd) (7)
+      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 美国
       - (TG:@tccjd) 新西兰
+      - (TG:@tccjd)新西兰 (2)
       - (TG:@tccjd) 新西兰 (2)
+      - (TG:@tccjd)新西兰 (3)
       - (TG:@tccjd) 新西兰 (3)
       - (TG:@tccjd) 新西兰 (4)
-      - (TG:@tccjd)新西兰
       - (TG:@tccjd) 新西兰 (5)
-      - (TG:@tccjd) 新西兰 (6)
-      - (TG:@tccjd) 新西兰 (7)
-      - (TG:@tccjd) 新西兰 (8)
-      - 🇺🇸 美国 | USA (2)
-      - 🇺🇸 美国 | USA (3)
-      - 🇭🇰 香港 | HKG
       - 🇸🇬 新加坡 | SGP
       - 🇸🇬 新加坡 | SGP (2)
+      - 🇸🇬 新加坡 | SGP (3)
+      - 🇸🇬 新加坡 | SGP (4)
       - 🇯🇵 日本 | JPN
       - 🇯🇵 日本 | JPN (2)
-      - 🇺🇸 美国 | USA (4)
       - 🇺🇸 美国 | USA (5)
       - 🇺🇸 美国 | USA (6)
       - 🇺🇸 美国 | USA (7)
-      - 🇳🇱 荷兰 | NLD
-      - 🇫🇷 法国 | FRA
-      - 🇺🇸 美国 | USA (8)
-      - 🇸🇪 瑞典 | SWE
-      - 🇨🇦 加拿大 | CAN
       - 🇩🇪 德国 | DEU
+      - 🇳🇱 荷兰 | NLD
       - 🇩🇪 德国 | DEU (2)
-      - 🇩🇪 德国 | DEU (3)
-      - 🇺🇸 美国 | USA (9)
-      - 🇩🇪 德国 | DEU (4)
-      - 🇦🇲 AM_20
-      - 🇷🇺 俄罗斯 | RUS
-      - 🇪🇪 爱沙尼亚 | EST
-      - 🇷🇺 俄罗斯 | RUS (2)
-      - 🇩🇪 德国 | DEU (5)
-      - 🇷🇴 罗马尼亚 | ROU
-      - 🇪🇸 西班牙 | ESP
-      - 🇸🇬 新加坡 | SGP (3)
-      - 🇸🇬 新加坡 | SGP (4)
-      - 美国(TG:@tccjd) (5)
-      - 美国(TG:@tccjd) (6)
-      - 英国(TG:@tccjd)
-      - 俄罗斯(TG:@tccjd)
-      - 日本(TG:@tccjd)
-      - 美国(TG:@tccjd) (7)
-      - 美国(TG:@tccjd) (8)
-      - 台湾(TG:@tccjd)
-      - 台湾(TG:@tccjd) (2)
-      - 台湾(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (2)
-      - 美国(TG:@tccjd) (9)
-      - 英国(TG:@tccjd) (3)
-      - 美国(TG:@tccjd) (10)
-      - 芬兰(TG:@tccjd)
-      - 芬兰 (TG:@tccjd)
-      - 中国(TG:@tccjd)
-      - 荷兰(TG:@tccjd)
-      - 德国(TG:@tccjd) (2)
-      - 日本(TG:@tccjd) (2)
-      - 俄罗斯(TG:@tccjd) (2)
-      - 加拿大(TG:@tccjd)
-      - 中国(TG:@tccjd) (2)
-      - 中国(TG:@tccjd) (3)
-      - 俄罗斯(TG:@tccjd) (3)
-      - 英国(TG:@tccjd) (4)
-      - 英国(TG:@tccjd) (5)
-      - 伊朗(TG:@tccjd)
-      - 俄罗斯 (TG:@tccjd)
-      - 美国(TG:@tccjd) (11)
-      - 俄罗斯(TG:@tccjd) (4)
-      - 中国(TG:@tccjd) (4)
-      - 荷兰(TG:@tccjd) (2)
-      - 荷兰(TG:@tccjd) (3)
-      - (TG:@tccjd)伊朗
-      - (TG:@tccjd)伊朗 (2)
-      - (TG:@tccjd) 伊朗 (2)
-      - (TG:@tccjd) 土耳其
-      - (TG:@tccjd) 英国
-      - (TG:@tccjd)芬兰
-      - (TG:@tccjd) 美国 (2)
-      - (TG:@tccjd) 英国 (2)
-      - (TG:@tccjd) 英国 (3)
-      - (TG:@tccjd) 英国 (4)
-      - (TG:@tccjd) 英国 (5)
-      - (TG:@tccjd) 英国 (6)
-      - (TG:@tccjd) 美国 (3)
-      - 🇭🇰 香港 | HKG (2)
-      - 🇲🇾 马来西亚 | MYS
-      - 🇲🇾 马来西亚 | MYS (2)
-      - 🇹🇼 🇨🇳 台湾 | TWN
+      - 🇫🇷 法国 | FRA
       - 🇬🇧 英国 | GBR
+      - 🇳🇱 荷兰 | NLD (2)
+      - 🇩🇪 德国 | DEU (3)
+      - 🇺🇸 美国 | USA (8)
+      - 🇳🇱 荷兰 | NLD (3)
+      - 🇨🇿 捷克 | CZE
+      - 🇺🇸 美国 | USA (9)
       - 🇺🇸 美国 | USA (10)
-      - 🇲🇾 马来西亚 | MYS (3)
+      - 🇸🇪 瑞典 | SWE
+      - 🇺🇸 美国 | USA (11)
+      - 🇱🇹 立陶宛 | LTU
+      - 🇳🇱 荷兰 | NLD (4)
+      - 🇵🇱 波兰 | POL
+      - 🇬🇪 GE_78
+      - 🇮🇳 印度 | IND
+      - 🇳🇱 荷兰 | NLD (5)
+      - 🇫🇷 法国 | FRA (2)
+      - 俄罗斯(TG:@tccjd)
+      - 美国(TG:@tccjd) (8)
+      - 俄罗斯(TG:@tccjd) (2)
+      - 俄罗斯(TG:@tccjd) (3)
+      - 印度(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (4)
+      - 俄罗斯(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (9)
+      - 美国(TG:@tccjd) (10)
+      - 美国(TG:@tccjd) (11)
       - 美国(TG:@tccjd) (12)
       - 美国(TG:@tccjd) (13)
+      - 西班牙(TG:@tccjd) (3)
+      - 西班牙(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (14)
       - 美国(TG:@tccjd) (15)
-      - 阿联酋(TG:@tccjd)
+      - 香港(TG:@tccjd)
       - 美国(TG:@tccjd) (16)
       - 美国(TG:@tccjd) (17)
       - 美国(TG:@tccjd) (18)
       - 美国(TG:@tccjd) (19)
+      - 俄罗斯(TG:@tccjd) (6)
+      - 俄罗斯(TG:@tccjd) (7)
       - 美国(TG:@tccjd) (20)
+      - 荷兰(TG:@tccjd)
+      - 英国(TG:@tccjd)
+      - 加拿大(TG:@tccjd)
+      - 加拿大(TG:@tccjd) (2)
+      - 印尼(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (8)
+      - 印尼(TG:@tccjd) (2)
+      - 阿尔巴尼亚(TG:@tccjd)
+      - 印尼(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (2)
+      - 德国(TG:@tccjd)
+      - 俄罗斯(TG:@tccjd) (9)
       - 美国(TG:@tccjd) (21)
+      - 荷兰(TG:@tccjd) (3)
+      - 荷兰(TG:@tccjd) (4)
       - 美国(TG:@tccjd) (22)
-      - 香港(TG:@tccjd)
+      - 美国(TG:@tccjd) (23)
+      - 俄罗斯(TG:@tccjd) (10)
+      - 德国(TG:@tccjd) (2)
+      - 印度(TG:@tccjd) (2)
+      - 意大利(TG:@tccjd) (21)
+      - 意大利(TG:@tccjd) (22)
+      - 意大利(TG:@tccjd) (23)
+      - 瑞士(TG:@tccjd)
+      - 意大利(TG:@tccjd) (24)
+      - 瑞典(TG:@tccjd)
+      - 美国(TG:@tccjd) (24)
+      - 意大利(TG:@tccjd) (25)
+      - 格鲁吉亚(TG:@tccjd)
+      - 台湾(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd)
+      - 爱尔兰(TG:@tccjd) (2)
+      - 荷兰(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (25)
+      - 尼日尔(TG:@tccjd)
+      - 美国(TG:@tccjd) (26)
+      - 台湾(TG:@tccjd) (2)
+      - 台湾(TG:@tccjd) (3)
+      - 尼日尔(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd)
+      - 土耳其(TG:@tccjd) (2)
+      - 土耳其(TG:@tccjd) (3)
       - 台湾(TG:@tccjd) (4)
-      - 香港(TG:@tccjd) (2)
-      - 德国(TG:@tccjd) (3)
+      - 爱尔兰(TG:@tccjd) (3)
+      - 罗马尼亚(TG:@tccjd)
+      - 荷兰(TG:@tccjd) (6)
+      - 美国(TG:@tccjd) (27)
+      - 美国(TG:@tccjd) (28)
+      - 印度(TG:@tccjd) (3)
+      - 美国(TG:@tccjd) (29)
+      - 美国(TG:@tccjd) (30)
+      - 美国(TG:@tccjd) (31)
+      - 西班牙(TG:@tccjd) (5)
+      - 美国(TG:@tccjd) (32)
+      - (TG:@tccjd)美国
+      - (TG:@tccjd) 中国台湾
+      - (TG:@tccjd) 美国 (2)
+      - (TG:@tccjd) 美国 (3)
+      - (TG:@tccjd)美国 (2)
+      - (TG:@tccjd)中国台湾
+      - (TG:@tccjd)美国 (3)
+      - (TG:@tccjd)美国 (4)
+      - (TG:@tccjd)美国 (5)
+      - (TG:@tccjd)伊朗
+      - (TG:@tccjd) 美国 (4)
+      - (TG:@tccjd) 伊朗
+      - (TG:@tccjd) 伊朗 (2)
+      - (TG:@tccjd) 以色列
+      - (TG:@tccjd)英国
+      - (TG:@tccjd) 伊朗 (3)
+      - (TG:@tccjd) 俄罗斯
+      - (TG:@tccjd)俄罗斯
+      - (TG:@tccjd) 伊朗 (4)
+      - (TG:@tccjd) 伊朗 (5)
+      - (TG:@tccjd)俄罗斯 (2)
+      - (TG:@tccjd)伊朗 (2)
+      - (TG:@tccjd) 俄罗斯 (2)
+      - (TG:@tccjd) 伊朗 (6)
+      - (TG:@tccjd) 瑞典
+      - (TG:@tccjd)爱尔兰
+      - (TG:@tccjd) 伊朗 (7)
+      - (TG:@tccjd) 爱尔兰
+      - (TG:@tccjd) 瑞典 (2)
+      - (TG:@tccjd) 瑞典 (3)
+      - (TG:@tccjd) 瑞典 (4)
+      - (TG:@tccjd) 中国台湾 (2)
+      - (TG:@tccjd) 美国 (5)
+      - (TG:@tccjd) 中国台湾 (3)
+      - YouTube顺丰资源 美国
+      - (TG:@tccjd)源 美国
+      - (TG:@tccjd) 爱尔兰 (2)
+      - (TG:@tccjd) 西班牙
+      - (TG:@tccjd) 保加利亚
+      - (TG:@tccjd) 中国台湾 (4)
+      - (TG:@tccjd) 俄罗斯 (3)
+      - (TG:@tccjd)保加利亚
+      - (TG:@tccjd)西班牙 (2)
+      - (TG:@tccjd)保加利亚 (2)
+      - (TG:@tccjd)保加利亚 (3)
+      - (TG:@tccjd) 西班牙 (2)
+      - (TG:@tccjd)爱尔兰 (2)
+      - (TG:@tccjd) 保加利亚 (2)
+      - (TG:@tccjd)美国 (6)
+      - (TG:@tccjd) 西班牙 (3)
+      - 🇸🇬 新加坡 | SGP (5)
+      - 美国(TG:@tccjd) (33)
+      - 哈萨克斯坦(TG:@tccjd)
+      - 美国(TG:@tccjd) (34)
+      - 美国(TG:@tccjd) (35)
+      - 美国(TG:@tccjd) (36)
+      - 美国(TG:@tccjd) (37)
 rule-providers:
   LocalAreaNetwork:
     type: http
